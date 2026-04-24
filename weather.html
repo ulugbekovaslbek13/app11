@@ -1,0 +1,66 @@
+<!DOCTYPE html>
+<html lang="uz">
+<head>
+    <meta charset="UTF-8">
+    <title>Ob-havo | Daily Project</title>
+    <style>
+        body {
+            background: linear-gradient(135deg, #00b4db, #0083b0);
+            height: 100vh;
+            margin: 0;
+            display: flex;
+            justify-content: center;
+            align-items: center;
+            font-family: 'Segoe UI', sans-serif;
+            color: white;
+        }
+        .card {
+            background: rgba(255, 255, 255, 0.2);
+            backdrop-filter: blur(10px);
+            padding: 40px;
+            border-radius: 20px;
+            text-align: center;
+            width: 300px;
+            border: 1px solid rgba(255, 255, 255, 0.3);
+            box-shadow: 0 8px 32px rgba(0, 0, 0, 0.2);
+        }
+        .temp {
+            font-size: 64px;
+            font-weight: bold;
+            margin: 10px 0;
+        }
+        .city {
+            font-size: 24px;
+            letter-spacing: 2px;
+        }
+        .desc {
+            text-transform: capitalize;
+            opacity: 0.8;
+        }
+        .details {
+            display: flex;
+            justify-content: space-around;
+            margin-top: 20px;
+            font-size: 14px;
+        }
+    </style>
+</head>
+<body>
+
+<div class="card">
+    <div class="city">Urganch</div>
+    <div class="temp">24°C</div>
+    <div class="desc">Quyoshli va Ochiq havo</div>
+    
+    <div class="details">
+        <div>
+            <strong>Namlik</strong><br>32%
+        </div>
+        <div>
+            <strong>Shamol</strong><br>4 m/s
+        </div>
+    </div>
+</div>
+
+</body>
+</html>
